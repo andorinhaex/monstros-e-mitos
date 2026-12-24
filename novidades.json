@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.1.0",
+  "date": "2026-12-24",
+  "title": "Tutorial e mesa nova",
+  "resumo": "Há um tutorial no menu que ensina a jogar passo a passo. A mesa mostra os 5 lugares das criaturas, as magias e habilidades têm moldura azul, e a carta que estás a ver na mão já não se fecha quando passas o rato por ela toda.",
+  "fotos": [
+   {
+    "agora": "tutorial.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.0.0",
   "date": "2026-12-24",
   "title": "Todas as cartas ilustradas",

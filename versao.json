@@ -1,8 +1,8 @@
 {
- "version": "1.0.0",
- "sha256": "39e44e0c777f3524ba64883082a6fbdda8de4fa238036209efd865bd607944fb",
- "sig": "yqY7jtsa+YxV48VL2ObKP6gsW57G496LjdTJe81Bw2LMBJDwkBb7R1twPrbw6YbrnSIY2c7+c6BJQmvgLkKUDQ==",
- "notes": "1.0.0: as 49 cartas já têm ilustração",
+ "version": "1.1.0",
+ "sha256": "80c82029cf660947414529bf51aa9fd8e44b75832f1d89388a002d162a559cdf",
+ "sig": "Z+m7rcCkdm+wbrQ2OPWzFT6PgzDK/V8X08YGur77S31/zmz42eoagsO+iMX7MPqvo2plgdZCzNeFE1Tx6kwzBg==",
+ "notes": "1.1.0: tutorial, 5 lugares marcados na mesa, moldura azul nas magias e habilidades",
  "minShell": "1.0.0",
- "size": 11125672
+ "size": 11459438
 }
