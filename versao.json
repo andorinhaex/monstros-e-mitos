@@ -1,8 +1,8 @@
 {
- "version": "0.1.1",
- "sha256": "bb14e38df075a933c2b90e0d78668fd3ef2cf860bee4383f7b84e293d0082a90",
- "sig": "Xg1QIILicBBwT0ZDf/u510G0EGhIqZl/vaYaQ1FNMJiw3XJrCCMp0HsCsJOOy+q4ZSeMUATcc6fwoF3bv2OQDQ==",
- "notes": "Primeira versão no Castrum.",
+ "version": "1.0.0",
+ "sha256": "39e44e0c777f3524ba64883082a6fbdda8de4fa238036209efd865bd607944fb",
+ "sig": "yqY7jtsa+YxV48VL2ObKP6gsW57G496LjdTJe81Bw2LMBJDwkBb7R1twPrbw6YbrnSIY2c7+c6BJQmvgLkKUDQ==",
+ "notes": "1.0.0: as 49 cartas já têm ilustração",
  "minShell": "1.0.0",
- "size": 5024784
+ "size": 11125672
 }

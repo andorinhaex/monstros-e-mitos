@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.0.0",
+  "date": "2026-12-24",
+  "title": "Todas as cartas ilustradas",
+  "resumo": "As 40 cartas que faltavam já têm pintura própria, da Moira ao Fado da Saudade, com a figura separada do fundo como nas outras. O Olharapo já tem o seu olho único.",
+  "fotos": [
+   {
+    "agora": "cartas.jpg"
+   }
+  ]
+ },
+ {
   "version": "0.1.1",
   "date": "2026-12-24",
   "title": "O Monstros e Mitos chega ao Castrum",
