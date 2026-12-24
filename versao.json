@@ -1,0 +1,8 @@
+{
+ "version": "0.1.1",
+ "sha256": "bb14e38df075a933c2b90e0d78668fd3ef2cf860bee4383f7b84e293d0082a90",
+ "sig": "Xg1QIILicBBwT0ZDf/u510G0EGhIqZl/vaYaQ1FNMJiw3XJrCCMp0HsCsJOOy+q4ZSeMUATcc6fwoF3bv2OQDQ==",
+ "notes": "Primeira versão no Castrum.",
+ "minShell": "1.0.0",
+ "size": 5024784
+}
