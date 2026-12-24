@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.2.0",
+  "date": "2026-12-24",
+  "title": "Campanha pelas lendas de Portugal",
+  "resumo": "Atravessa Portugal do Douro ao Cabo das Tormentas, com um rival em cada região e dois rivais novos: o Galo de Barcelos e o Pastor da Estrela. Cada região vencida dá-te cartas novas para montares os teus baralhos. Os ataques e as magias têm agora efeitos próprios de cada elemento, as criaturas épicas e lendárias entram em campo com um momento especial, e os menus têm música tradicional com gaita-de-foles, cavaquinho e adufe.",
+  "fotos": [
+   {
+    "agora": "mapa.jpg"
+   },
+   {
+    "agora": "lenda.jpg"
+   }
+  ]
+ },
+ {
   "version": "1.1.0",
   "date": "2026-12-24",
   "title": "Tutorial e mesa nova",
