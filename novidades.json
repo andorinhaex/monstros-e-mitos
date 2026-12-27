@@ -1,5 +1,12 @@
 [
  {
+  "version": "1.2.1",
+  "date": "2026-12-27",
+  "title": "Correções",
+  "resumo": "Sair ou desistir de uma partida a meio de uma animação já não deixa a mesa num estado errado, nem a jogada do rival passa para a partida seguinte. No mapa, o duplo clique numa região começa logo a partida, e as regiões fechadas dizem o que tens de vencer para lá chegar. Se o baralho em uso ficar incompleto, o jogo avisa e passa para o baralho inicial.",
+  "fotos": []
+ },
+ {
   "version": "1.2.0",
   "date": "2026-12-24",
   "title": "Campanha pelas lendas de Portugal",

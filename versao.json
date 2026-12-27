@@ -1,8 +1,8 @@
 {
- "version": "1.2.0",
- "sha256": "1e47a5f3d77da4c3357eecf026e9cc585f373e094f04e05a2cf78008c51dbf6c",
- "sig": "qp+4UADADSfN9e/3extMC6Boyxu7qiFOfj581Ry8GudBjtBjtav1LxVhsTQtrgV/8hfrp1ysglYeWLCeWjJbAQ==",
- "notes": "1.2.0: campanha pelo mapa de Portugal com cartas como prémio, baralhos com as cartas ganhas, animações por elemento e música tradicional",
+ "version": "1.2.1",
+ "sha256": "29fe31b15703c9b2e800cc3ecce54d3c5770561542b72eb2c147dbaefe40bf0a",
+ "sig": "wUsKKGgYemMEeuwJ8LeiLLpyI+aDKN9jFDLXHOSX9Ps2KYiff4Zbyi06XaSb0sWdtfItXAnhjG9sKq3+mPv6BQ==",
+ "notes": "1.2.1: correções (sair a meio de animações, mapa, baralho em uso)",
  "minShell": "1.0.0",
- "size": 12539980
+ "size": 12540552
 }
